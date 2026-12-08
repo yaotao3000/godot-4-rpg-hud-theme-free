@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="Breakwater Watch · Godot RPG HUD"
+run/main_scene="res://sample.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.8980, 0.9569, 0.9373, 1)
